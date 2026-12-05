@@ -37,7 +37,7 @@ static Node* make_leaf(double value){
 static double node_mean(const Sample *data, const int *idx, int n){
     double s = .0;
     for (int i = 0; i<n; i++){
-        s += data[idx[i]].y
+        s += data[idx[i]].y;
     }
     return s/n;
 }
